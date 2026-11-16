@@ -23,7 +23,7 @@ I work on **disaster risk management** and **resilient infrastructure** — usin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/aaronopdyke/building-codes-cba-site">
+      <a href="https://aaronopdyke.github.io/building-regulations-CBA/">
         <img src="assets/tile-building-codes.svg" alt="Building Codes CBA Explorer" width="100%" />
       </a>
       <p align="center"><b>🏗️ Building Codes CBA Explorer</b><br/>
