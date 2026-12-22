@@ -18,42 +18,16 @@ I work on **disaster risk management** and **resilient infrastructure** — usin
   <img src="https://img.shields.io/badge/HTML%2FJS-E34F26?logo=html5&logoColor=white" alt="HTML/JS" />
 </p>
 
-## 🗂️ Portfolio
+## 🗂️ Repositories
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://aaronopdyke.github.io/building-regulations-CBA/">
-        <img src="assets/tile-building-codes.svg" alt="Building Codes CBA Explorer" width="100%" />
-      </a>
-      <p align="center"><b>🏗️ Building Codes CBA Explorer</b><br/>
-      <sub>Interactive explorer for building-code cost-benefit analysis</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aaronopdyke/exposure-analytics">
-        <img src="assets/tile-exposure.svg" alt="Exposure Analytics" width="100%" />
-      </a>
-      <p align="center"><b>🛰️ Exposure Analytics</b><br/>
-      <sub>A suite of analytics to compare global exposure models</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aaronopdyke/ucc-database">
-        <img src="assets/tile-ucc.svg" alt="Unit Construction Costs database" width="100%" />
-      </a>
-      <p align="center"><b>🧱 Unit Construction Costs</b><br/>
-      <sub>Database of unit construction costs (UCC)</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/GFDRR/urban_validation">
-        <img src="assets/tile-satellite-buildings.svg" alt="Assessment of Satellite-Derived Building Datasets" width="100%" />
-      </a>
-      <p align="center"><b>📡 Assessment of Satellite-Derived Building Datasets</b><br/>
-      <sub>Validation of global building footprint and settlement layers</sub></p>
-    </td>
-  </tr>
-</table>
+<!-- repos:start -->
+- [exposure-analytics](https://github.com/aaronopdyke/exposure-analytics): This is a suite of analytics to compare exposure data and models.
+- [ucc-database](https://github.com/aaronopdyke/ucc-database): Database of unit construction costs (UCC). ([website](https://aaronopdyke.github.io/ucc-database/))
+<!-- repos:end -->
+
+**Other projects**
+
+- [GFDRR/urban_validation](https://github.com/GFDRR/urban_validation): Validation of satellite-derived building datasets
 
 ## 💡 Interests
 
@@ -64,7 +38,7 @@ I work on **disaster risk management** and **resilient infrastructure** — usin
 
 ## 🔗 Find me elsewhere
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aaronopdyke-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaronopdyke/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aaronopdyke-0A66C2?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg3IDYgMi41IDZTLjAyIDQuODguMDIgMy41IDEuMTMgMSAyLjUgMXMyLjQ4IDEuMTIgMi40OCAyLjV6TTUgOEgwdjE2aDVWOHptNy45OCAwSDguMDF2MTZoNC45N3YtOC40YzAtNC42NyA2LjAzLTUuMDUgNi4wMyAwVjI0SDI0VjEzLjg3YzAtNy44OC04LjkyLTcuNTktMTEuMDItMy43MVY4eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/aaronopdyke/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--1507--6270-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1507-6270)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com.au/citations?user=tRhsM5AAAAAJ&hl=en)
 
